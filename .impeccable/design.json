@@ -1,0 +1,329 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-09-27T15:04:44.892563+00:00",
+  "title": "Design System: Tomás Valença Fotografia",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Branco mineral",
+        "tonalRamp": [
+          "oklch(15% 0.00284 128.49)",
+          "oklch(27% 0.00284 128.49)",
+          "oklch(38% 0.00284 128.49)",
+          "oklch(50% 0.00284 128.49)",
+          "oklch(61% 0.00284 128.49)",
+          "oklch(73% 0.00284 128.49)",
+          "oklch(84% 0.00284 128.49)",
+          "oklch(95% 0.00284 128.49)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "Branco",
+        "tonalRamp": [
+          "oklch(15% 0.00000 89.88)",
+          "oklch(27% 0.00000 89.88)",
+          "oklch(38% 0.00000 89.88)",
+          "oklch(50% 0.00000 89.88)",
+          "oklch(61% 0.00000 89.88)",
+          "oklch(73% 0.00000 89.88)",
+          "oklch(84% 0.00000 89.88)",
+          "oklch(95% 0.00000 89.88)"
+        ]
+      },
+      "slate": {
+        "role": "primary",
+        "displayName": "Azul ardósia",
+        "tonalRamp": [
+          "oklch(15% 0.03834 230.55)",
+          "oklch(27% 0.03834 230.55)",
+          "oklch(38% 0.03834 230.55)",
+          "oklch(50% 0.03834 230.55)",
+          "oklch(61% 0.03834 230.55)",
+          "oklch(73% 0.03834 230.55)",
+          "oklch(84% 0.03834 230.55)",
+          "oklch(95% 0.03834 230.55)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Grafite",
+        "tonalRamp": [
+          "oklch(15% 0.01367 229.58)",
+          "oklch(27% 0.01367 229.58)",
+          "oklch(38% 0.01367 229.58)",
+          "oklch(50% 0.01367 229.58)",
+          "oklch(61% 0.01367 229.58)",
+          "oklch(73% 0.01367 229.58)",
+          "oklch(84% 0.01367 229.58)",
+          "oklch(95% 0.01367 229.58)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Cinza profundo",
+        "tonalRamp": [
+          "oklch(15% 0.01860 233.37)",
+          "oklch(27% 0.01860 233.37)",
+          "oklch(38% 0.01860 233.37)",
+          "oklch(50% 0.01860 233.37)",
+          "oklch(61% 0.01860 233.37)",
+          "oklch(73% 0.01860 233.37)",
+          "oklch(84% 0.01860 233.37)",
+          "oklch(95% 0.01860 233.37)"
+        ]
+      },
+      "stone": {
+        "role": "neutral",
+        "displayName": "Pedra",
+        "tonalRamp": [
+          "oklch(15% 0.01216 79.78)",
+          "oklch(27% 0.01216 79.78)",
+          "oklch(38% 0.01216 79.78)",
+          "oklch(50% 0.01216 79.78)",
+          "oklch(61% 0.01216 79.78)",
+          "oklch(73% 0.01216 79.78)",
+          "oklch(84% 0.01216 79.78)",
+          "oklch(95% 0.01216 79.78)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Divisória mineral",
+        "tonalRamp": [
+          "oklch(15% 0.00453 179.72)",
+          "oklch(27% 0.00453 179.72)",
+          "oklch(38% 0.00453 179.72)",
+          "oklch(50% 0.00453 179.72)",
+          "oklch(61% 0.00453 179.72)",
+          "oklch(73% 0.00453 179.72)",
+          "oklch(84% 0.00453 179.72)",
+          "oklch(95% 0.00453 179.72)"
+        ]
+      },
+      "wash": {
+        "role": "neutral",
+        "displayName": "Lavagem azul",
+        "tonalRamp": [
+          "oklch(15% 0.00601 223.46)",
+          "oklch(27% 0.00601 223.46)",
+          "oklch(38% 0.00601 223.46)",
+          "oklch(50% 0.00601 223.46)",
+          "oklch(61% 0.00601 223.46)",
+          "oklch(73% 0.00601 223.46)",
+          "oklch(84% 0.00601 223.46)",
+          "oklch(95% 0.00601 223.46)"
+        ]
+      },
+      "on-slate": {
+        "role": "neutral",
+        "displayName": "Branco azulado",
+        "tonalRamp": [
+          "oklch(15% 0.00857 225.09)",
+          "oklch(27% 0.00857 225.09)",
+          "oklch(38% 0.00857 225.09)",
+          "oklch(50% 0.00857 225.09)",
+          "oklch(61% 0.00857 225.09)",
+          "oklch(73% 0.00857 225.09)",
+          "oklch(84% 0.00857 225.09)",
+          "oklch(95% 0.00857 225.09)"
+        ]
+      },
+      "focus": {
+        "role": "primary",
+        "displayName": "Ardósia de foco",
+        "tonalRamp": [
+          "oklch(15% 0.03531 230.78)",
+          "oklch(27% 0.03531 230.78)",
+          "oklch(38% 0.03531 230.78)",
+          "oklch(50% 0.03531 230.78)",
+          "oklch(61% 0.03531 230.78)",
+          "oklch(73% 0.03531 230.78)",
+          "oklch(84% 0.03531 230.78)",
+          "oklch(95% 0.03531 230.78)"
+        ]
+      },
+      "control-line": {
+        "role": "neutral",
+        "displayName": "Linha de controle",
+        "tonalRamp": [
+          "oklch(15% 0.02685 229.31)",
+          "oklch(27% 0.02685 229.31)",
+          "oklch(38% 0.02685 229.31)",
+          "oklch(50% 0.02685 229.31)",
+          "oklch(61% 0.02685 229.31)",
+          "oklch(73% 0.02685 229.31)",
+          "oklch(84% 0.02685 229.31)",
+          "oklch(95% 0.02685 229.31)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Título principal."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Títulos de seção."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Subtítulos."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Texto de leitura."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Botões principais."
+      },
+      "note": {
+        "displayName": "Note",
+        "purpose": "Avisos e metadados."
+      }
+    },
+    "shadows": [
+      {
+        "name": "floating-contact",
+        "value": "0 3px 16px #1d252926",
+        "purpose": "Separação da ação fixa sobre o conteúdo."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "Pressão e rotação do ícone do FAQ."
+      },
+      {
+        "name": "press-duration",
+        "value": "160ms",
+        "purpose": "Transição base dos botões."
+      },
+      {
+        "name": "press-active",
+        "value": "100ms",
+        "purpose": "Resposta ao pressionar."
+      },
+      {
+        "name": "faq-rotation",
+        "value": "180ms",
+        "purpose": "Giro do ícone ao abrir a pergunta."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "intermediate-max",
+        "value": "1100px"
+      },
+      {
+        "name": "mobile-max",
+        "value": "760px"
+      },
+      {
+        "name": "wide-min",
+        "value": "1600px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Botão principal",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Contato com foco visível e resposta à pressão; nenhum hover distinto está implementado.",
+      "html": "<button class=\"ds-primary\">Consultar minha data<svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" aria-hidden=\"true\"><path d=\"M6 18 18 6M6 6h12v12\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button>",
+      "css": ".ds-primary {display:inline-flex;align-items:center;justify-content:center;gap:1.25rem;padding:1rem 1.35rem;min-height:52px;border:0;font:500 .9375rem/1.4 \"DM Sans\",Arial,sans-serif;cursor:pointer;transition:transform var(--press-duration,160ms) var(--ease-out,cubic-bezier(.23,1,.32,1));background:var(--slate,#344e5b);color:var(--white,#fff);} .ds-primary:focus-visible { outline:3px solid var(--focus,#627b88); outline-offset:5px; } .ds-primary:active {transform:scale(.97);transition-duration:100ms;} .ds-primary:disabled {opacity:.55;cursor:wait;}"
+    },
+    {
+      "name": "Botão claro",
+      "kind": "button",
+      "refersTo": "button-light",
+      "description": "Contato com foco visível e resposta à pressão; nenhum hover distinto está implementado.",
+      "html": "<button class=\"ds-light\">Conversar no WhatsApp<svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" aria-hidden=\"true\"><path d=\"M6 18 18 6M6 6h12v12\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button>",
+      "css": ".ds-light {display:inline-flex;align-items:center;justify-content:center;gap:1.25rem;padding:1rem 1.35rem;min-height:52px;border:0;font:500 .9375rem/1.4 \"DM Sans\",Arial,sans-serif;cursor:pointer;transition:transform var(--press-duration,160ms) var(--ease-out,cubic-bezier(.23,1,.32,1));background:var(--paper,#f6f7f5);color:var(--slate,#344e5b);} .ds-light:focus-visible { outline:3px solid var(--focus,#627b88); outline-offset:5px; } .ds-light:active {transform:scale(.97);transition-duration:100ms;} .ds-light:disabled {opacity:.55;cursor:wait;}"
+    },
+    {
+      "name": "Ação textual",
+      "kind": "button",
+      "refersTo": "button-text",
+      "description": "Conversa específica de serviço com divisória em ardósia.",
+      "html": "<button class=\"ds-text\">Conversar sobre meu casamento<svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" aria-hidden=\"true\"><path d=\"M6 18 18 6M6 6h12v12\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button>",
+      "css": ".ds-text {padding:.75rem 0;min-height:48px;border:0;border-bottom:1px solid var(--slate,#344e5b);background:transparent;color:var(--slate,#344e5b);font:.9375rem/1.5 \"DM Sans\",Arial,sans-serif;display:inline-flex;align-items:center;justify-content:space-between;gap:.8rem;cursor:pointer;text-align:left;} .ds-text:focus-visible { outline:3px solid var(--focus,#627b88); outline-offset:5px; }"
+    },
+    {
+      "name": "Mensagem preparada",
+      "kind": "input",
+      "refersTo": "message-field",
+      "description": "Prévia editável, não formulário de contratação.",
+      "html": "<label class=\"ds-label\" for=\"ds-message\">Mensagem preparada</label><textarea class=\"ds-message\" id=\"ds-message\" rows=\"5\">Olá, Tomás!\nData: __\nLocal: __</textarea>",
+      "css": ".ds-label {display:block;font:.9375rem/1.65 \"DM Sans\",Arial,sans-serif;margin:1.5rem 0 .5rem;} .ds-message {width:100%;font:1rem/1.6 \"DM Sans\",Arial,sans-serif;padding:1rem;border:1px solid #8fa3ad;resize:vertical;background:var(--paper,#f6f7f5);color:var(--ink,#1d2529);caret-color:var(--slate,#344e5b);} .ds-message:focus-visible { outline:3px solid var(--focus,#627b88); outline-offset:5px; }"
+    },
+    {
+      "name": "Navegação textual",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Links visíveis e quebráveis, sem menu recolhido.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Navegação principal\"><a href=\"#fotografias\">Fotografias</a><a href=\"#sobre\">Sobre mim</a><a href=\"#duvidas\">Dúvidas</a></nav>",
+      "css": ".ds-nav {display:flex;flex-wrap:wrap;gap:2rem;color:var(--ink,#1d2529);font:.9375rem/1.65 \"DM Sans\",Arial,sans-serif;} .ds-nav a {min-height:44px;display:flex;align-items:center;border-bottom:1px solid transparent;color:inherit;text-decoration:none;} .ds-nav a:focus-visible { outline:3px solid var(--focus,#627b88); outline-offset:5px; }"
+    },
+    {
+      "name": "Serviço editorial",
+      "kind": "card",
+      "refersTo": "service-container",
+      "description": "Grupo aberto com linha superior, sem elevação.",
+      "html": "<article class=\"ds-service\"><h3>Civil &amp; intimistas</h3><p>Poucas pessoas, muita história.</p><ul><li>Planejamento prévio</li><li>Retratos do casal e da família</li></ul></article>",
+      "css": ".ds-service {border-top:1px solid var(--slate,#344e5b);padding-top:1.75rem;display:flex;flex-direction:column;color:var(--ink,#1d2529);font:1rem/1.65 \"DM Sans\",Arial,sans-serif;} .ds-service h3 {font:400 2.1rem/1.12 \"Fraunces\",Georgia,serif;letter-spacing:-.025em;margin:0 0 1rem;} .ds-service p {color:var(--muted,#566269);margin:0;} .ds-service ul {padding:1rem 0 1.5rem 1.05rem;margin:0;color:var(--muted,#566269);font-size:.9375rem;} .ds-service li {padding:.3rem 0;}"
+    },
+    {
+      "name": "Pergunta frequente",
+      "kind": "custom",
+      "refersTo": "faq-disclosure",
+      "description": "Disclosure nativo com ícone SVG que gira ao abrir.",
+      "html": "<details class=\"ds-faq\"><summary>Como recebo uma proposta?<svg viewBox=\"0 0 24 24\" width=\"19\" height=\"19\" fill=\"none\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5v14\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\"/></svg></summary><p>Pelo WhatsApp, com data, local e tipo de celebração.</p></details>",
+      "css": ".ds-faq {border-bottom:1px solid var(--line,#d9dddc);color:var(--ink,#1d2529);font:1rem/1.65 \"DM Sans\",Arial,sans-serif;} .ds-faq summary {cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:1.25rem 0;min-height:56px;font-weight:500;} .ds-faq summary::-webkit-details-marker {display:none;} .ds-faq svg {color:var(--slate,#344e5b);flex:0 0 auto;transition:transform 180ms var(--ease-out,cubic-bezier(.23,1,.32,1));} .ds-faq[open] svg {transform:rotate(45deg);} .ds-faq p {margin:0;padding:0 2rem 1.4rem 0;color:var(--muted,#566269);} .ds-faq summary:focus-visible { outline:3px solid var(--focus,#627b88); outline-offset:5px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "O olhar documental, natural e acolhedor",
+    "overview": "Fotografias lideram uma identidade pessoal, calma e próxima. O branco mineral abre espaço para as imagens; o azul ardósia articula títulos e ações, enquanto a serifada expressiva mantém o caráter humano. Esta documentação registra a base construída e a direção já aprovada, sem criar uma nova identidade.\n\nA composição combina respiro generoso, proporções assimétricas e controles diretos. Fotografias e retrato são demonstrativos; sua identificação permanece legível. A interface usa fontes locais e transições breves nos controles, sem entradas que escondam conteúdo.",
+    "keyCharacteristics": [
+      "Fotografias sem molduras ornamentais.",
+      "Fraunces expressiva com DM Sans legível.",
+      "Superfícies minerais, divisórias finas e ações em ardósia.",
+      "Composição assimétrica que se reorganiza no celular."
+    ],
+    "rules": [
+      {
+        "name": "The Slate Action Rule",
+        "body": "Ardósia concentra as ações principais e as ênfases tipográficas; preservar o branco mineral como base de leitura.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Voices Rule",
+        "body": "Fraunces conduz títulos; DM Sans conduz leitura, navegação e controles. Itálico participa do título, sem criar um rótulo decorativo adicional.",
+        "section": "typography"
+      },
+      {
+        "name": "The Photo First Rule",
+        "body": "Deixar as imagens definirem a composição, com cortes proporcionais e legendas úteis; não adicionar molduras ornamentais.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do preservar os contrastes de texto e o foco visível nos controles.",
+      "Do manter os títulos em Fraunces e o conteúdo funcional em DM Sans, servidas localmente.",
+      "Do reorganizar colunas e navegação para celular e manter a seleção fotográfica legível.",
+      "Do identificar imagens de IA e personagem fictício na demonstração."
+    ],
+    "donts": [
+      "Don't inventar avaliações, prêmios, clientes ou quantidades de trabalhos.",
+      "Don't acrescentar rótulos decorativos acima dos títulos.",
+      "Don't usar molduras ornamentais nas fotografias ou animações que atrasem o acesso ao conteúdo.",
+      "Don't apresentar preço público ou tratar o clique de contato como reserva confirmada nesta página."
+    ]
+  }
+}

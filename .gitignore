@@ -1,0 +1,5 @@
+.sites-runtime/
+*.tar.gz
+node_modules/
+.playwright-cli/
+.impeccable/review/
