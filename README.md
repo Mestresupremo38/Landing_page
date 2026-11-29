@@ -10,7 +10,7 @@ Execute `python3 -m http.server 4189 --directory dist` nesta pasta e abra `http:
 
 ## Conectar o WhatsApp
 
-Edite `dist/config.js` e preencha `whatsappNumber` com um número autorizado, com país e DDD, somente dígitos. Os botões passarão a abrir `wa.me` com uma mensagem preparada para o serviço escolhido. A mensagem exige envio pelo visitante. Sem número, a demonstração revela uma prévia copiável no fim da página. Não há atendimento ou reserva real.
+Edite `dist/config.js` e preencha `whatsappNumber` com um número autorizado, com país e DDD, somente dígitos. Os botões passarão a abrir `wa.me` com uma mensagem preparada para o serviço escolhido.
 
 O evento local `photographer:contact` permite uma integração futura de medição de cliques. Nenhum serviço de analytics está conectado. Para medir consultas, é preciso registrar o resultado no atendimento.
 
